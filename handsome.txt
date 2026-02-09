@@ -1,2 +1,6 @@
 Handsome is created in local, at 10:38am.
+<<<<<<< HEAD
 Handsome feels lonely, at 10:53am.
+=======
+Pretty likes Handsome, at 10:47am.
+>>>>>>> pretty
